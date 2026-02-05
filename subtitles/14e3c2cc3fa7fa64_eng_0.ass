@@ -1,0 +1,378 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.02,0:00:13.23,Default,,0,0,0,,[exclaiming, grunting]
+Dialogue: 0,0:00:14.73,0:00:15.94,Default,,0,0,0,,{\an8}Skadoosh.
+Dialogue: 0,0:00:17.98,0:00:19.98,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:00:33.87,0:00:35.50,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:00:36.92,0:00:39.47,Default,,0,0,0,,No, no, no!
+Dialogue: 0,0:00:40.42,0:00:42.51,Default,,0,0,0,,You called the knights?
+Dialogue: 0,0:00:42.59,0:00:43.97,Default,,0,0,0,,What?
+Dialogue: 0,0:00:47.01,0:00:48.14,Default,,0,0,0,,Who, me?
+Dialogue: 0,0:00:48.22,0:00:49.35,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:00:52.18,0:00:53.18,Default,,0,0,0,,Come on, let's go!
+Dialogue: 0,0:00:54.27,0:00:56.69,Default,,0,0,0,,To the docks. Run!
+Dialogue: 0,0:00:57.73,0:00:59.65,Default,,0,0,0,,- Come on, let's go!\N- Run!
+Dialogue: 0,0:00:59.73,0:01:00.73,Default,,0,0,0,,Get the boat!
+Dialogue: 0,0:01:00.82,0:01:04.20,Default,,0,0,0,,Every time I trust you,\Nyou ruin everything.
+Dialogue: 0,0:01:04.28,0:01:07.62,Default,,0,0,0,,- We had nothing to do with this.\N- Whoa, whoa. Truce, remember?
+Dialogue: 0,0:01:07.70,0:01:11.75,Default,,0,0,0,,- Good news. We called the knights.\N- [laughs nervously, shushes]
+Dialogue: 0,0:01:11.83,0:01:14.96,Default,,0,0,0,,Uh, did I say nothing?\N[chuckles nervously]
+Dialogue: 0,0:01:15.04,0:01:17.63,Default,,0,0,0,,- You! I should have known.\N- [gasping]
+Dialogue: 0,0:01:18.58,0:01:21.50,Default,,0,0,0,,The knights are headed to the docks.\NThey've found our island.
+Dialogue: 0,0:01:30.35,0:01:32.35,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:01:40.86,0:01:41.86,Default,,0,0,0,,Fire!
+Dialogue: 0,0:01:45.11,0:01:47.86,Default,,0,0,0,,- [crashing]\N- [screaming]
+Dialogue: 0,0:01:47.95,0:01:50.91,Default,,0,0,0,,- Every pirate for themselves.\N- Oh no!
+Dialogue: 0,0:02:00.67,0:02:03.88,Default,,0,0,0,,{\an8}[Mr. Ping] Forouzan, wait!
+Dialogue: 0,0:02:04.38,0:02:07.59,Default,,0,0,0,,{\an8}Wait! Oh… I'm sorry!
+Dialogue: 0,0:02:07.67,0:02:13.76,Default,,0,0,0,,{\an8}For what? Calling the knights?\NDestroying my fleet? Breaking my heart?
+Dialogue: 0,0:02:13.85,0:02:14.85,Default,,0,0,0,,{\an8}[grunts]
+Dialogue: 0,0:02:15.81,0:02:18.65,Default,,0,0,0,,{\an8}Good riddance. [grunts]
+Dialogue: 0,0:02:18.73,0:02:20.19,Default,,0,0,0,,{\an8}Uh, for all of it.
+Dialogue: 0,0:02:20.27,0:02:23.82,Default,,0,0,0,,{\an8}But I'm not sorry\Nfor the good times we had.
+Dialogue: 0,0:02:23.90,0:02:25.74,Default,,0,0,0,,[emotional music plays]
+Dialogue: 0,0:02:25.82,0:02:27.99,Default,,0,0,0,,I know you aren't either.
+Dialogue: 0,0:02:28.57,0:02:29.40,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:02:33.49,0:02:35.12,Default,,0,0,0,,{\an8}- [cannonball whistling]\N- [exclaims]
+Dialogue: 0,0:02:39.46,0:02:40.46,Default,,0,0,0,,{\an8}[grunting]
+Dialogue: 0,0:02:41.46,0:02:43.55,Default,,0,0,0,,{\an8}The crate! She has it!
+Dialogue: 0,0:02:44.54,0:02:46.54,Default,,0,0,0,,{\an8}[wind whistles]
+Dialogue: 0,0:02:49.09,0:02:51.09,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:03:06.27,0:03:08.27,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:03:21.83,0:03:22.83,Default,,0,0,0,,[shrieks]
+Dialogue: 0,0:03:23.67,0:03:26.97,Default,,0,0,0,,- [Drake] Storm the island!\N- [knight] Go! Go! Go!
+Dialogue: 0,0:03:27.05,0:03:28.72,Default,,0,0,0,,[knight 2] Get them!
+Dialogue: 0,0:03:39.97,0:03:43.47,Default,,0,0,0,,The pirates were totally gonna let us go.\NNow we're gonna get arrested!
+Dialogue: 0,0:03:43.56,0:03:45.81,Default,,0,0,0,,- That's the plan. [grunts]\N- [grunts]
+Dialogue: 0,0:03:45.90,0:03:48.53,Default,,0,0,0,,For better or for worse,\Nthey'll get us to England.
+Dialogue: 0,0:03:48.61,0:03:49.95,Default,,0,0,0,,But we need that crate.
+Dialogue: 0,0:03:50.03,0:03:52.32,Default,,0,0,0,,Forouzan has\Nthe fastest ship on the seven seas.
+Dialogue: 0,0:03:52.40,0:03:53.69,Default,,0,0,0,,We'll never catch up to her.
+Dialogue: 0,0:03:53.78,0:03:55.24,Default,,0,0,0,,Hey, no, we don't have to.
+Dialogue: 0,0:03:55.32,0:03:59.28,Default,,0,0,0,,She always moved her loot\Nto her secret stash, up there.
+Dialogue: 0,0:03:59.37,0:04:01.37,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:04:03.37,0:04:06.41,Default,,0,0,0,,Oh! We'd watch the sunset from the peak.
+Dialogue: 0,0:04:07.75,0:04:10.21,Default,,0,0,0,,[Mr. Ping] {\i1}Counting doubloons.{\i0}
+Dialogue: 0,0:04:10.30,0:04:12.30,Default,,0,0,0,,- [laughing]\N- [coins clinking]
+Dialogue: 0,0:04:14.80,0:04:16.80,Default,,0,0,0,,[emotional music plays]
+Dialogue: 0,0:04:17.51,0:04:18.47,Default,,0,0,0,,- [yelling]\N- [gasps]
+Dialogue: 0,0:04:19.56,0:04:20.56,Default,,0,0,0,,[groans]
+Dialogue: 0,0:04:23.02,0:04:25.06,Default,,0,0,0,,Let's go, pirate scum.
+Dialogue: 0,0:04:25.56,0:04:29.27,Default,,0,0,0,,Okay, but how\Ndo we get through all of that?
+Dialogue: 0,0:04:29.36,0:04:30.36,Default,,0,0,0,,[Mr. Ping] Follow me!
+Dialogue: 0,0:04:34.28,0:04:35.11,Default,,0,0,0,,[Colin grunts]
+Dialogue: 0,0:04:35.91,0:04:37.83,Default,,0,0,0,,- [clanking]\N- [groaning]
+Dialogue: 0,0:04:48.00,0:04:49.42,Default,,0,0,0,,[Po, softly] Stealth mode.
+Dialogue: 0,0:04:51.13,0:04:54.13,Default,,0,0,0,,[gasps, chuckles excitedly]
+Dialogue: 0,0:04:54.97,0:04:57.72,Default,,0,0,0,,[laughs, grunts]
+Dialogue: 0,0:04:58.76,0:04:59.68,Default,,0,0,0,,Dad!
+Dialogue: 0,0:05:00.51,0:05:01.51,Default,,0,0,0,,Hurry up.
+Dialogue: 0,0:05:02.22,0:05:04.81,Default,,0,0,0,,- [gasps] Ooh, yes!\N- [grunting]
+Dialogue: 0,0:05:07.35,0:05:10.40,Default,,0,0,0,,- [knight 3] Check there.\N- [gasping, muttering]
+Dialogue: 0,0:05:15.19,0:05:16.94,Default,,0,0,0,,[Po chuckles excitedly]
+Dialogue: 0,0:05:18.78,0:05:21.03,Default,,0,0,0,,You know this island really well.
+Dialogue: 0,0:05:21.12,0:05:24.12,Default,,0,0,0,,[chuckles] Pirate stuff…
+Dialogue: 0,0:05:24.20,0:05:27.33,Default,,0,0,0,,Uh, sorry, Po.\NI know it's embarrassing, but…
+Dialogue: 0,0:05:27.42,0:05:30.01,Default,,0,0,0,,No, I, I think it's kinda cool.
+Dialogue: 0,0:05:30.50,0:05:32.21,Default,,0,0,0,,Really? I'm cool?
+Dialogue: 0,0:05:32.30,0:05:34.18,Default,,0,0,0,,- [soft music plays]\N- [sighs]
+Dialogue: 0,0:05:34.76,0:05:36.30,Default,,0,0,0,,[Po] Super cool.
+Dialogue: 0,0:05:36.80,0:05:40.35,Default,,0,0,0,,Look at us. Cool dudes being cool.
+Dialogue: 0,0:05:40.43,0:05:41.26,Default,,0,0,0,,Totally.
+Dialogue: 0,0:05:41.35,0:05:43.69,Default,,0,0,0,,That is the opposite of what you two are.
+Dialogue: 0,0:05:43.77,0:05:45.19,Default,,0,0,0,,She's just jelly.
+Dialogue: 0,0:05:45.73,0:05:46.90,Default,,0,0,0,,They're so cute!
+Dialogue: 0,0:05:46.98,0:05:49.19,Default,,0,0,0,,[groans] I'm gonna hurl.
+Dialogue: 0,0:05:51.27,0:05:53.65,Default,,0,0,0,,[grunts] Why are you stopping?
+Dialogue: 0,0:05:53.73,0:05:55.90,Default,,0,0,0,,- It's time to turn you in.\N- [grunts]
+Dialogue: 0,0:05:55.99,0:05:57.70,Default,,0,0,0,,After we get my crate.
+Dialogue: 0,0:05:57.78,0:05:59.45,Default,,0,0,0,,Why? What's in it?
+Dialogue: 0,0:05:59.53,0:06:00.82,Default,,0,0,0,,None of your concern.
+Dialogue: 0,0:06:00.91,0:06:04.29,Default,,0,0,0,,[scoffs] You're going back on your word.\NYou're trying to escape.
+Dialogue: 0,0:06:04.37,0:06:06.12,Default,,0,0,0,,I'm just trying to get my things.
+Dialogue: 0,0:06:06.20,0:06:09.33,Default,,0,0,0,,And besides,\NI'm not the only one Forouzan stole from.
+Dialogue: 0,0:06:09.42,0:06:12.13,Default,,0,0,0,,I doubt you'd want\Nyour big moment turning us over to Drake
+Dialogue: 0,0:06:12.21,0:06:14.84,Default,,0,0,0,,to get upstaged by your missing antlers.
+Dialogue: 0,0:06:16.51,0:06:18.80,Default,,0,0,0,,[grunts] After you.
+Dialogue: 0,0:06:24.10,0:06:26.10,Default,,0,0,0,,[Meatmasher grunting]
+Dialogue: 0,0:06:29.14,0:06:30.43,Default,,0,0,0,,- [grunts]\N- [Meatmasher] Mash.
+Dialogue: 0,0:06:30.52,0:06:33.31,Default,,0,0,0,,- Mash. Meat. Mash!\N- [Akna] Aw. Look at Meatmasher go.
+Dialogue: 0,0:06:33.40,0:06:34.69,Default,,0,0,0,,True to his name.
+Dialogue: 0,0:06:35.61,0:06:37.11,Default,,0,0,0,,- [snorts]\N- [yelling]
+Dialogue: 0,0:06:38.78,0:06:40.78,Default,,0,0,0,,[knights yelling]
+Dialogue: 0,0:06:43.28,0:06:44.91,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:49.87,0:06:51.66,Default,,0,0,0,,[exclaiming, grunting]
+Dialogue: 0,0:06:56.63,0:06:57.92,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:11.48,0:07:12.44,Default,,0,0,0,,- [grunts]\N- [yells]
+Dialogue: 0,0:07:12.52,0:07:13.35,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:14.19,0:07:16.11,Default,,0,0,0,,Awesome!
+Dialogue: 0,0:07:18.48,0:07:20.02,Default,,0,0,0,,[Colin groans]
+Dialogue: 0,0:07:20.90,0:07:22.78,Default,,0,0,0,,Oh. The rope.
+Dialogue: 0,0:07:22.86,0:07:27.82,Default,,0,0,0,,Aw, ol' ropey's still here.\NHe's seen a lot of narrow escapes.
+Dialogue: 0,0:07:29.00,0:07:32.71,Default,,0,0,0,,[Mr. Ping]\N{\i1}And one romantic escape. {\i0}[chuckles]
+Dialogue: 0,0:07:35.46,0:07:36.92,Default,,0,0,0,,I knew it.
+Dialogue: 0,0:07:37.92,0:07:40.34,Default,,0,0,0,,She loves her grappling hooks.
+Dialogue: 0,0:07:50.27,0:07:54.48,Default,,0,0,0,,- [sighs]\N- [coughs] Your breath smells.
+Dialogue: 0,0:07:54.56,0:07:57.56,Default,,0,0,0,,You're welcome to stop breathing any time.
+Dialogue: 0,0:08:00.28,0:08:03.99,Default,,0,0,0,,- Okay, now we just--\N- [shushes] If they see me with you…
+Dialogue: 0,0:08:05.91,0:08:06.99,Default,,0,0,0,,[yelping]
+Dialogue: 0,0:08:07.58,0:08:09.54,Default,,0,0,0,,- [gasping]\N- Yeah!
+Dialogue: 0,0:08:13.12,0:08:14.12,Default,,0,0,0,,Hurry up.
+Dialogue: 0,0:08:17.17,0:08:19.51,Default,,0,0,0,,Lead the way, Dad. Up top.
+Dialogue: 0,0:08:19.59,0:08:21.68,Default,,0,0,0,,It's just up these steps.
+Dialogue: 0,0:08:21.76,0:08:22.76,Default,,0,0,0,,[groans]
+Dialogue: 0,0:08:26.14,0:08:26.97,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:08:27.64,0:08:29.56,Default,,0,0,0,,Attack!
+Dialogue: 0,0:08:37.81,0:08:39.06,Default,,0,0,0,,[knight 4] You hear that?
+Dialogue: 0,0:08:40.36,0:08:41.69,Default,,0,0,0,,[knight 5] Check there.
+Dialogue: 0,0:08:41.78,0:08:44.07,Default,,0,0,0,,- [panting, whimpering]\N- Get 'em!
+Dialogue: 0,0:08:53.37,0:08:54.29,Default,,0,0,0,,Huh?
+Dialogue: 0,0:08:54.37,0:08:57.00,Default,,0,0,0,,[exclaiming]
+Dialogue: 0,0:08:57.08,0:08:57.91,Default,,0,0,0,,What?
+Dialogue: 0,0:08:58.00,0:08:59.00,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:08:59.79,0:09:01.58,Default,,0,0,0,,[exclaiming]
+Dialogue: 0,0:09:02.30,0:09:04.01,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:09:08.18,0:09:10.22,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:10.97,0:09:13.51,Default,,0,0,0,,[growls]
+Dialogue: 0,0:09:15.85,0:09:18.27,Default,,0,0,0,,[Mr. Ping] It's just around this corner.
+Dialogue: 0,0:09:20.86,0:09:22.53,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:09:30.83,0:09:33.62,Default,,0,0,0,,[Akna] Whoa. [chuckles] There's the crate!
+Dialogue: 0,0:09:36.37,0:09:38.08,Default,,0,0,0,,Alright, Akna.
+Dialogue: 0,0:09:38.71,0:09:41.67,Default,,0,0,0,,[chuckles] I did some solid work on this.
+Dialogue: 0,0:09:42.30,0:09:43.88,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:09:43.96,0:09:47.96,Default,,0,0,0,,[gasps] The Dragon Master! [grunts]
+Dialogue: 0,0:09:48.05,0:09:49.89,Default,,0,0,0,,Help me find my sword.
+Dialogue: 0,0:09:50.55,0:09:51.38,Default,,0,0,0,,On it.
+Dialogue: 0,0:09:52.72,0:09:55.68,Default,,0,0,0,,[yelps] I'm not asleep. [grunts]
+Dialogue: 0,0:09:56.23,0:09:59.48,Default,,0,0,0,,What? Hey!\NHands off the Pirate Queen's loot.
+Dialogue: 0,0:10:00.77,0:10:03.11,Default,,0,0,0,,Weimin? You're still here?
+Dialogue: 0,0:10:03.19,0:10:06.32,Default,,0,0,0,,These pirates are the only people\Nwho treat me with respect.
+Dialogue: 0,0:10:06.40,0:10:08.94,Default,,0,0,0,,Maybe I finally found my place, huh?
+Dialogue: 0,0:10:09.03,0:10:10.91,Default,,0,0,0,,The island's getting raided.
+Dialogue: 0,0:10:12.70,0:10:14.33,Default,,0,0,0,,Ah, come on!
+Dialogue: 0,0:10:18.16,0:10:19.70,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:10:19.79,0:10:21.00,Default,,0,0,0,,[Blade] There it is.
+Dialogue: 0,0:10:25.09,0:10:26.30,Default,,0,0,0,,[Blade grunts]
+Dialogue: 0,0:10:27.21,0:10:28.80,Default,,0,0,0,,That Black Steel's no joke!
+Dialogue: 0,0:10:37.68,0:10:39.52,Default,,0,0,0,,Your antlers are over there.
+Dialogue: 0,0:10:39.60,0:10:41.10,Default,,0,0,0,,Ah, yes.
+Dialogue: 0,0:10:42.40,0:10:43.82,Default,,0,0,0,,[knights] Over here! This way!
+Dialogue: 0,0:10:43.90,0:10:45.03,Default,,0,0,0,,What did you do?
+Dialogue: 0,0:10:45.11,0:10:46.78,Default,,0,0,0,,- [growling]\N- [gasping]
+Dialogue: 0,0:10:47.28,0:10:50.12,Default,,0,0,0,,- [footsteps approach]\N- [suspenseful music plays]
+Dialogue: 0,0:10:57.33,0:10:58.92,Default,,0,0,0,,[exclaims]
+Dialogue: 0,0:10:59.00,0:11:01.88,Default,,0,0,0,,It's fine. We have the chest.\NThat's what matters.
+Dialogue: 0,0:11:01.96,0:11:03.59,Default,,0,0,0,,[Drake] Stand down.
+Dialogue: 0,0:11:08.30,0:11:11.14,Default,,0,0,0,,Sir, may I present\Nthe apprehended fugitive,
+Dialogue: 0,0:11:11.22,0:11:13.01,Default,,0,0,0,,Luthera of Landreth.
+Dialogue: 0,0:11:14.05,0:11:15.97,Default,,0,0,0,,[growls]
+Dialogue: 0,0:11:16.06,0:11:19.44,Default,,0,0,0,,Luthera, dear, where have you been?
+Dialogue: 0,0:11:21.64,0:11:24.73,Default,,0,0,0,,Catalogue this room\Nwhile I take care of this.
+Dialogue: 0,0:11:26.15,0:11:27.86,Default,,0,0,0,,- You can't touch--\N- [roars]
+Dialogue: 0,0:11:27.94,0:11:29.02,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:11:29.61,0:11:31.20,Default,,0,0,0,,So what's the deal with this dude?
+Dialogue: 0,0:11:31.28,0:11:34.03,Default,,0,0,0,,He's a family friend.\NAlfie's former squire.
+Dialogue: 0,0:11:34.12,0:11:36.37,Default,,0,0,0,,Master of War now.
+Dialogue: 0,0:11:36.45,0:11:40.04,Default,,0,0,0,,Unfortunately,\Nthat does mean I'm seeing you on business.
+Dialogue: 0,0:11:40.12,0:11:44.54,Default,,0,0,0,,You've caused quite the commotion,\Nevading our rookie here for months.
+Dialogue: 0,0:11:44.63,0:11:48.09,Default,,0,0,0,,You took something you shouldn't have.\NWe'll need that sword back.
+Dialogue: 0,0:11:48.17,0:11:50.26,Default,,0,0,0,,- Whoa, whoa, whoa. Hold on.\N- Po!
+Dialogue: 0,0:11:51.72,0:11:53.31,Default,,0,0,0,,I-It's fine.
+Dialogue: 0,0:11:54.14,0:11:56.14,Default,,0,0,0,,[atmospheric music plays]
+Dialogue: 0,0:11:58.10,0:11:59.81,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:12:07.57,0:12:11.07,Default,,0,0,0,,I know it means a great deal to you,\Nbut it belongs to the knights.
+Dialogue: 0,0:12:11.15,0:12:14.28,Default,,0,0,0,,[Drake] I'll take good care of it,\NLuthera, I promise.
+Dialogue: 0,0:12:14.36,0:12:19.03,Default,,0,0,0,,However, we'll need to try you in court\Nfor the theft and for evading arrest.
+Dialogue: 0,0:12:19.12,0:12:20.33,Default,,0,0,0,,Nothing personal.
+Dialogue: 0,0:12:21.95,0:12:23.29,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:23.96,0:12:26.63,Default,,0,0,0,,Wait. What about my friends?
+Dialogue: 0,0:12:26.71,0:12:28.17,Default,,0,0,0,,What about them?
+Dialogue: 0,0:12:28.25,0:12:31.92,Default,,0,0,0,,Um, sir, hello, uh,\NI-I cut a deal with the fugitive.
+Dialogue: 0,0:12:32.01,0:12:35.47,Default,,0,0,0,,Her cooperation in exchange for\Nthe transport of the others to London.
+Dialogue: 0,0:12:36.05,0:12:38.09,Default,,0,0,0,,[grunts] A deal?
+Dialogue: 0,0:12:38.18,0:12:40.60,Default,,0,0,0,,Your pursuit of Luthera\Nwas supposed to be simple.
+Dialogue: 0,0:12:40.68,0:12:42.77,Default,,0,0,0,,A month at most, Sir Carlos.
+Dialogue: 0,0:12:42.85,0:12:45.06,Default,,0,0,0,,I-- Sorry, it's Colin.
+Dialogue: 0,0:12:45.14,0:12:49.10,Default,,0,0,0,,Um, and I understand it is unorthodox,\Nbut I gave my word.
+Dialogue: 0,0:12:50.52,0:12:53.52,Default,,0,0,0,,Hm. You've somehow made this\Neven more difficult.
+Dialogue: 0,0:12:53.61,0:12:57.86,Default,,0,0,0,,However,\NI am not one to betray a knight's word.
+Dialogue: 0,0:12:57.95,0:13:00.91,Default,,0,0,0,,You heard Conrad. Come along.
+Dialogue: 0,0:13:01.62,0:13:03.12,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:13:03.20,0:13:04.53,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:08.79,0:13:12.13,Default,,0,0,0,,[chuckles] Aw, hey guys, come on.
+Dialogue: 0,0:13:12.21,0:13:13.38,Default,,0,0,0,,Hey!
+Dialogue: 0,0:13:13.46,0:13:16.88,Default,,0,0,0,,Oh yeah, don't worry. We'll take that one.\NLighten the load a little.
+Dialogue: 0,0:13:17.68,0:13:21.31,Default,,0,0,0,,Allow us. You are our guests.
+Dialogue: 0,0:13:21.39,0:13:23.73,Default,,0,0,0,,[tense music plays]
+Dialogue: 0,0:13:26.77,0:13:28.69,Default,,0,0,0,,[chuckles] Um…
+Dialogue: 0,0:13:29.19,0:13:30.78,Default,,0,0,0,,I'll keep watch here, hm?
+Dialogue: 0,0:13:30.86,0:13:33.53,Default,,0,0,0,,But can you tell someone to bring me food?
+Dialogue: 0,0:13:34.44,0:13:35.27,Default,,0,0,0,,Guys?
+Dialogue: 0,0:13:36.45,0:13:37.28,Default,,0,0,0,,Colin?
+Dialogue: 0,0:13:52.34,0:13:53.17,Default,,0,0,0,,Coming through!
+Dialogue: 0,0:13:53.25,0:13:55.46,Default,,0,0,0,,- Hey, watch it!\N- If I could just squeeze through…
+Dialogue: 0,0:13:55.55,0:13:56.38,Default,,0,0,0,,Psst!
+Dialogue: 0,0:13:56.47,0:13:59.64,Default,,0,0,0,,Don't worry. If they really lock you up,\Nwe'll get you out.
+Dialogue: 0,0:13:59.72,0:14:02.01,Default,,0,0,0,,- Hey!\N- Lawfully! Yeesh!
+Dialogue: 0,0:14:02.64,0:14:05.60,Default,,0,0,0,,But at least we're going to England.\NThat's good, right?
+Dialogue: 0,0:14:06.18,0:14:07.56,Default,,0,0,0,,[Blade] I sure hope so.
+Dialogue: 0,0:14:13.90,0:14:17.11,Default,,0,0,0,,I want every last one\Nof these pirate scoundrels rounded up!
+Dialogue: 0,0:14:17.19,0:14:20.11,Default,,0,0,0,,Mash! [groans] I'm mashed…
+Dialogue: 0,0:14:20.20,0:14:23.25,Default,,0,0,0,,Hey! Ease up on the Meat-man.
+Dialogue: 0,0:14:23.33,0:14:26.13,Default,,0,0,0,,- Oi! Shut it!\N- [Meatmasher] Mash. [groans] Mash.
+Dialogue: 0,0:14:33.96,0:14:36.96,Default,,0,0,0,,Thanks so much for taking that,\Nbut we'll just take it back.
+Dialogue: 0,0:14:37.05,0:14:38.05,Default,,0,0,0,,Is there a problem?
+Dialogue: 0,0:14:38.72,0:14:41.60,Default,,0,0,0,,If it's going on a British ship,\Nit must be catalogued.
+Dialogue: 0,0:14:41.68,0:14:43.31,Default,,0,0,0,,Who has the combination?
+Dialogue: 0,0:14:45.85,0:14:46.85,Default,,0,0,0,,Luthera?
+Dialogue: 0,0:14:47.77,0:14:51.19,Default,,0,0,0,,Dear, I'm giving you a chance,\Nbut you're going to have to cooperate.
+Dialogue: 0,0:14:51.77,0:14:53.86,Default,,0,0,0,,It's just… l-luggage.
+Dialogue: 0,0:14:53.94,0:14:56.28,Default,,0,0,0,,In a locked box\Nthat none of you will open?
+Dialogue: 0,0:14:56.86,0:14:58.15,Default,,0,0,0,,Yes…
+Dialogue: 0,0:14:59.49,0:15:00.87,Default,,0,0,0,,Very well then.
+Dialogue: 0,0:15:01.95,0:15:03.16,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:04.83,0:15:06.96,Default,,0,0,0,,[Akna] Dang it, that sword.
+Dialogue: 0,0:15:11.83,0:15:16.92,Default,,0,0,0,,[chuckles] See, that's my son's hat.\NProtects his soft head.
+Dialogue: 0,0:15:17.00,0:15:21.46,Default,,0,0,0,,My dad's right. My head's really soft.\NLike bao, mad squishy. [jabbers]
+Dialogue: 0,0:15:22.76,0:15:25.22,Default,,0,0,0,,This doesn't seem like luggage.
+Dialogue: 0,0:15:25.30,0:15:29.47,Default,,0,0,0,,[gasps] Those are dangerous weapons, sir.\NThat glove almost killed me.
+Dialogue: 0,0:15:29.56,0:15:32.52,Default,,0,0,0,,They can create\Nearthquakes a-and fire from nothing.
+Dialogue: 0,0:15:32.60,0:15:34.35,Default,,0,0,0,,I've seen it with my own eyes.
+Dialogue: 0,0:15:34.44,0:15:35.82,Default,,0,0,0,,You lied to me.
+Dialogue: 0,0:15:35.90,0:15:36.73,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:15:36.82,0:15:39.03,Default,,0,0,0,,Interesting. Is it true?
+Dialogue: 0,0:15:39.11,0:15:41.82,Default,,0,0,0,,[grunting] They must be destroyed.
+Dialogue: 0,0:15:41.90,0:15:44.11,Default,,0,0,0,,Alfie was trying to do it\Nbefore his death.
+Dialogue: 0,0:15:44.20,0:15:47.16,Default,,0,0,0,,I've never heard of any such mission,
+Dialogue: 0,0:15:47.24,0:15:50.87,Default,,0,0,0,,and using your departed brother's name\Nto smuggle weapons for pirates
+Dialogue: 0,0:15:50.96,0:15:53.00,Default,,0,0,0,,is quite low, Luthera.
+Dialogue: 0,0:15:53.08,0:15:55.37,Default,,0,0,0,,- [exclaims]\N- Whoa, okay, chill!
+Dialogue: 0,0:15:55.46,0:15:57.71,Default,,0,0,0,,She's telling the truth.\NThe world is in danger.
+Dialogue: 0,0:15:57.80,0:16:01.64,Default,,0,0,0,,If these are truly so powerful,\Nthey belong with England,
+Dialogue: 0,0:16:01.72,0:16:03.97,Default,,0,0,0,,under the purview of the Queen,
+Dialogue: 0,0:16:04.05,0:16:06.30,Default,,0,0,0,,and her knights, of course.
+Dialogue: 0,0:16:06.39,0:16:10.31,Default,,0,0,0,,Yes. You're the knights.\NYou're supposed to do the right thing.
+Dialogue: 0,0:16:10.39,0:16:12.73,Default,,0,0,0,,Oh, but that's the trick, dear.
+Dialogue: 0,0:16:12.81,0:16:18.57,Default,,0,0,0,,As Master of War,\NI decide what the right thing is, not you.
+Dialogue: 0,0:16:18.65,0:16:20.53,Default,,0,0,0,,Bring the crate to my quarters.
+Dialogue: 0,0:16:20.61,0:16:23.28,Default,,0,0,0,,Let a real knight handle this.
+Dialogue: 0,0:16:29.83,0:16:31.12,Default,,0,0,0,,Uh, Blade?
+Dialogue: 0,0:16:31.91,0:16:36.58,Default,,0,0,0,,- You've made a right mess of things.\N- Haven't you ever stood for something?
+Dialogue: 0,0:16:36.67,0:16:37.92,Default,,0,0,0,,I stand for England!
+Dialogue: 0,0:16:38.00,0:16:39.79,Default,,0,0,0,,- Blade?\N- This is bigger than that.
+Dialogue: 0,0:16:39.88,0:16:41.13,Default,,0,0,0,,Uh, Blade?
+Dialogue: 0,0:16:42.72,0:16:44.76,Default,,0,0,0,,[sighs] Yep.
+Dialogue: 0,0:16:44.84,0:16:47.59,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:16:47.68,0:16:50.73,Default,,0,0,0,,Pippity-pah, parry, pah! [laughs]
+Dialogue: 0,0:16:54.48,0:16:56.90,Default,,0,0,0,,Oh, you're being a bad boy, Po.
+Dialogue: 0,0:16:56.98,0:16:58.86,Default,,0,0,0,,[scoffs] Just like my dad.
+Dialogue: 0,0:17:02.03,0:17:03.07,Default,,0,0,0,,Huh?
+Dialogue: 0,0:17:13.41,0:17:15.33,Default,,0,0,0,,Time to fight dirty, Po.
+Dialogue: 0,0:17:16.62,0:17:17.54,Default,,0,0,0,,[yells]
+Dialogue: 0,0:17:17.62,0:17:19.33,Default,,0,0,0,,- [crunching]\N- [yelling]
+Dialogue: 0,0:17:19.42,0:17:21.51,Default,,0,0,0,,You just got pirated by Pirate Pop.
+Dialogue: 0,0:17:23.21,0:17:25.13,Default,,0,0,0,,Kicking some serious butt, Dad!
+Dialogue: 0,0:17:25.22,0:17:26.85,Default,,0,0,0,,I love family bonding.
+Dialogue: 0,0:17:28.05,0:17:31.30,Default,,0,0,0,,Stand down, Luthera. You are out of line.
+Dialogue: 0,0:17:32.60,0:17:34.48,Default,,0,0,0,,And you're in my way.
+Dialogue: 0,0:17:34.56,0:17:35.73,Default,,0,0,0,,- [yelling]\N- [exclaims]
+Dialogue: 0,0:17:37.31,0:17:39.27,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:17:39.86,0:17:42.70,Default,,0,0,0,,- What now?\N- Our boat. We left it right over…
+Dialogue: 0,0:17:45.99,0:17:49.29,Default,,0,0,0,,Um… The boat…
+Dialogue: 0,0:17:49.36,0:17:51.40,Default,,0,0,0,,Any other options? Uh…
+Dialogue: 0,0:17:51.99,0:17:54.87,Default,,0,0,0,,[groaning, growling]
+Dialogue: 0,0:17:58.58,0:18:02.29,Default,,0,0,0,,[roars]
+Dialogue: 0,0:18:03.71,0:18:06.55,Default,,0,0,0,,- [yelling]\N- [groans]
+Dialogue: 0,0:18:07.13,0:18:08.38,Default,,0,0,0,,[knight 6] Let's go.
+Dialogue: 0,0:18:08.47,0:18:09.89,Default,,0,0,0,,- Let's go.\N- [growling]
+Dialogue: 0,0:18:12.22,0:18:13.47,Default,,0,0,0,,[roars]
+Dialogue: 0,0:18:18.39,0:18:19.56,Default,,0,0,0,,It's been fun, kids.
+Dialogue: 0,0:18:19.65,0:18:22.49,Default,,0,0,0,,No matter what,\NSir Drake cannot get those weapons.
+Dialogue: 0,0:18:22.56,0:18:24.52,Default,,0,0,0,,He doesn't understand the risks.
+Dialogue: 0,0:18:24.61,0:18:26.70,Default,,0,0,0,,Yeah! And also, I don't like him.
+Dialogue: 0,0:18:26.78,0:18:27.95,Default,,0,0,0,,With you on that one.
+Dialogue: 0,0:18:28.03,0:18:29.37,Default,,0,0,0,,You have no way out.
+Dialogue: 0,0:18:29.45,0:18:31.20,Default,,0,0,0,,Hand over the crate.
+Dialogue: 0,0:18:31.28,0:18:32.91,Default,,0,0,0,,- Never.\N- [horn sounds]
+Dialogue: 0,0:18:33.58,0:18:36.21,Default,,0,0,0,,- [gasps] Fou-Fou!\N- Fou-Fou?
+Dialogue: 0,0:18:38.21,0:18:40.21,Default,,0,0,0,,- [horn sounds]\N- [dramatic music plays]
+Dialogue: 0,0:18:42.92,0:18:44.21,Default,,0,0,0,,[growls]
+Dialogue: 0,0:18:44.29,0:18:47.21,Default,,0,0,0,,- She remembered the good times.\N- Aw…
+Dialogue: 0,0:18:49.84,0:18:52.30,Default,,0,0,0,,They've been working\Nwith the Pirate Queen all along.
+Dialogue: 0,0:18:52.39,0:18:54.18,Default,,0,0,0,,Arrest them!
+Dialogue: 0,0:19:02.73,0:19:04.27,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:19:04.36,0:19:05.40,Default,,0,0,0,,- Dad.\N- [Blade yells]
+Dialogue: 0,0:19:05.48,0:19:06.90,Default,,0,0,0,,Yes… Yes, son?
+Dialogue: 0,0:19:06.98,0:19:08.15,Default,,0,0,0,,We can't beat them.
+Dialogue: 0,0:19:08.24,0:19:11.37,Default,,0,0,0,,Well then, I will fight to the death.
+Dialogue: 0,0:19:11.45,0:19:14.50,Default,,0,0,0,,No. You and Forouzan\Ncan get away while we hold them off.
+Dialogue: 0,0:19:14.58,0:19:16.08,Default,,0,0,0,,B-But I'm not leaving you.
+Dialogue: 0,0:19:16.16,0:19:17.95,Default,,0,0,0,,I believe in you, Dad.
+Dialogue: 0,0:19:18.04,0:19:21.13,Default,,0,0,0,,I didn't before and that was my fault\Nbecause I was being a bad boy.
+Dialogue: 0,0:19:21.21,0:19:23.00,Default,,0,0,0,,More like a little stinker.
+Dialogue: 0,0:19:23.08,0:19:25.33,Default,,0,0,0,,But you're a pirate\Nwho can kick serious butt,
+Dialogue: 0,0:19:25.42,0:19:27.59,Default,,0,0,0,,and I know you can keep the weapons safe.
+Dialogue: 0,0:19:27.67,0:19:30.13,Default,,0,0,0,,My dad is the Soul Reaper.\NHow cool is that?
+Dialogue: 0,0:19:30.22,0:19:32.72,Default,,0,0,0,,[emotional music plays]
+Dialogue: 0,0:19:33.51,0:19:35.64,Default,,0,0,0,,I'll meet you in England on the new moon.
+Dialogue: 0,0:19:35.72,0:19:39.35,Default,,0,0,0,,[splutters] I'll keep the weapons safe,\NI promise.
+Dialogue: 0,0:19:39.43,0:19:40.64,Default,,0,0,0,,I know you will.
+Dialogue: 0,0:19:41.27,0:19:42.10,Default,,0,0,0,,Pitty-hawk!
+Dialogue: 0,0:19:42.19,0:19:44.82,Default,,0,0,0,,[screams]
+Dialogue: 0,0:19:47.61,0:19:48.44,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:49.74,0:19:51.87,Default,,0,0,0,,[Mr. Ping] Could not stay away, huh?
+Dialogue: 0,0:19:55.41,0:19:57.16,Default,,0,0,0,,Don't make me regret this.
+Dialogue: 0,0:20:00.08,0:20:01.67,Default,,0,0,0,,[Mr. Ping] Turn this ship around.
+Dialogue: 0,0:20:05.13,0:20:06.55,Default,,0,0,0,,But your team.
+Dialogue: 0,0:20:11.80,0:20:13.47,Default,,0,0,0,,[Mr. Ping] Turn around.
+Dialogue: 0,0:20:18.39,0:20:20.85,Default,,0,0,0,,Okay. You got it, Reaper.
+Dialogue: 0,0:20:20.93,0:20:23.77,Default,,0,0,0,,[exhilarating music plays]
+Dialogue: 0,0:20:30.53,0:20:31.95,Default,,0,0,0,,She's getting away.
+Dialogue: 0,0:20:38.03,0:20:39.78,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:20:39.87,0:20:41.54,Default,,0,0,0,,The weapons. The weapons!
+Dialogue: 0,0:20:41.62,0:20:42.66,Default,,0,0,0,,Hm?
+Dialogue: 0,0:20:47.67,0:20:48.88,Default,,0,0,0,,[whistles]
+Dialogue: 0,0:20:49.71,0:20:51.42,Default,,0,0,0,,[deep groaning]
+Dialogue: 0,0:20:53.34,0:20:54.80,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:20:59.97,0:21:01.60,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:21:03.64,0:21:06.14,Default,,0,0,0,,- Yes!\N- [grunting]
+Dialogue: 0,0:21:06.23,0:21:09.82,Default,,0,0,0,,Okay, fine. Your dad is pretty cool.
+Dialogue: 0,0:21:09.90,0:21:11.57,Default,,0,0,0,,[grunts] I know.
+Dialogue: 0,0:21:11.65,0:21:14.03,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:21:14.11,0:21:16.53,Default,,0,0,0,,Just like old times.
+Dialogue: 0,0:21:17.61,0:21:19.61,Default,,0,0,0,,[majestic music plays]
+Dialogue: 0,0:21:31.75,0:21:35.75,Default,,0,0,0,,[sighs] Think he can keep\Nthe weapons safe?
+Dialogue: 0,0:21:36.88,0:21:38.92,Default,,0,0,0,,That's the Soul Reaper\Nyou're talking about.
+Dialogue: 0,0:21:39.59,0:21:42.68,Default,,0,0,0,,If anyone can do it, it's him.
+Dialogue: 0,0:21:42.76,0:21:45.43,Default,,0,0,0,,The apple doesn't fall\Nfar from the tree, I see.
+Dialogue: 0,0:21:45.52,0:21:48.15,Default,,0,0,0,,More like the noodles, um…
+Dialogue: 0,0:21:48.23,0:21:51.03,Default,,0,0,0,,don't fall far from,\Nlike, uh, the noodle pot.
+Dialogue: 0,0:21:51.11,0:21:52.11,Default,,0,0,0,,[shushes]
+Dialogue: 0,0:21:53.61,0:21:56.03,Default,,0,0,0,,[breathing shakily]
+Dialogue: 0,0:21:57.15,0:21:59.36,Default,,0,0,0,,He is not happy.
+Dialogue: 0,0:21:59.45,0:22:00.28,Default,,0,0,0,,Good.
+Dialogue: 0,0:22:01.99,0:22:02.82,Default,,0,0,0,,[exclaims]
+Dialogue: 0,0:22:03.66,0:22:04.87,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:22:07.50,0:22:08.34,Default,,0,0,0,,[Drake grunts]
+Dialogue: 0,0:22:09.21,0:22:10.71,Default,,0,0,0,,[groans, teeth chatter]
+Dialogue: 0,0:22:10.79,0:22:13.29,Default,,0,0,0,,Load them onto the ship\Nand keep an eye on them.
+Dialogue: 0,0:22:13.38,0:22:14.97,Default,,0,0,0,,These are dangerous criminals,
+Dialogue: 0,0:22:15.05,0:22:17.93,Default,,0,0,0,,supplying the Pirate Queen Forouzan\Nwith weapons.
+Dialogue: 0,0:22:18.01,0:22:19.85,Default,,0,0,0,,That is not what happened.
+Dialogue: 0,0:22:19.93,0:22:24.14,Default,,0,0,0,,You're going to answer for your crimes.\NJust you wait.
+Dialogue: 0,0:22:26.73,0:22:28.86,Default,,0,0,0,,Okay. We've been in a pickle before.
+Dialogue: 0,0:22:28.94,0:22:32.53,Default,,0,0,0,,We just gotta get to England\Nand break out, okay?
+Dialogue: 0,0:22:32.61,0:22:36.66,Default,,0,0,0,,Something tells me,\Nthis time, it won't be that simple.
+Dialogue: 0,0:22:36.74,0:22:38.87,Default,,0,0,0,,[snarls]
+Dialogue: 0,0:22:42.37,0:22:46.04,Default,,0,0,0,,[rhythmic music plays]
